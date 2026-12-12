@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "product": "tempotantrum",
+  "version": "0.5.1",
+  "released": "2026-12-11",
+  "page": "https://tools.sweetjusticesound.com/tempotantrum/",
+  "downloads": [
+    {
+      "system": "macOS",
+      "file": "TempoTantrum-0.5.1-macOS-Installer.pkg",
+      "url": "https://d256uo02zng5wx.cloudfront.net/tempotantrum/ed7413085356c465/TempoTantrum-0.5.1-macOS-Installer.pkg.enc",
+      "size": 16682471,
+      "sha256": "fa38b36463579a644ac6404ef679def70d18ac329239bf4b6f3b7e67c14fbbc2"
+    }
+  ],
+  "key_url": "https://73f6o55s3tcynhkocvxwuq2r2a0efnii.lambda-url.eu-west-2.on.aws/"
+}

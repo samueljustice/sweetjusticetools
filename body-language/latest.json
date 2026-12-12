@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "product": "body-language",
+  "version": "0.2.6",
+  "released": "2026-12-08",
+  "page": "https://tools.sweetjusticesound.com/body-language/",
+  "downloads": [
+    {
+      "system": "macOS",
+      "file": "BodyLanguage-0.2.6-macOS-Test-Installer.pkg",
+      "url": "https://d256uo02zng5wx.cloudfront.net/body-language/6aca634ba74369fb/BodyLanguage-0.2.6-macOS-Test-Installer.pkg.enc",
+      "size": 34782846,
+      "sha256": "bfa209cfa1790224dc9a44736373ab23e49aeae2c25affb0e45a93a4fb87339a"
+    },
+    {
+      "system": "Windows",
+      "file": "BodyLanguage-0.2.6-Windows-Installer.exe",
+      "url": "https://d256uo02zng5wx.cloudfront.net/body-language/bbac974fde040e38/BodyLanguage-0.2.6-Windows-Installer.exe.enc",
+      "size": 11340797,
+      "sha256": "8b0488ed7b09ba8ed38c959d0aa8ad0b8f6a74359c378cc14855e37e5fb35ff9"
+    }
+  ],
+  "key_url": "https://73f6o55s3tcynhkocvxwuq2r2a0efnii.lambda-url.eu-west-2.on.aws/"
+}

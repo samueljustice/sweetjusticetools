@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "product": "sweej-db-downloader",
+  "version": "0.5.3",
+  "released": "2026-12-12",
+  "page": "https://tools.sweetjusticesound.com/sweej-db-downloader/",
+  "downloads": [
+    {
+      "system": "macOS",
+      "file": "SweejLink-0.5.3-macOS-Installer.pkg",
+      "url": "https://d256uo02zng5wx.cloudfront.net/sweej-db-downloader/76e8c9aedb52688c/SweejLink-0.5.3-macOS-Installer.pkg.enc",
+      "size": 15569159,
+      "sha256": "840409a2705678f9e0871a4b537d9281d0eb454d1b5184648e411750117d640f"
+    },
+    {
+      "system": "Windows",
+      "file": "SweejLink-0.5.3-Windows-Installer.exe",
+      "url": "https://d256uo02zng5wx.cloudfront.net/sweej-db-downloader/d9ddf57b0d779b89/SweejLink-0.5.3-Windows-Installer.exe.enc",
+      "size": 10284480,
+      "sha256": "a855e5475bb037ae7052815539a970e7c431e1611bfcc6e543d57f6cefe1ac83"
+    }
+  ],
+  "key_url": "https://73f6o55s3tcynhkocvxwuq2r2a0efnii.lambda-url.eu-west-2.on.aws/"
+}

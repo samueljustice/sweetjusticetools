@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "product": "cinedeploy",
+  "version": "2.3.0",
+  "released": "2026-12-11",
+  "page": "https://tools.sweetjusticesound.com/cinedeploy/",
+  "downloads": [
+    {
+      "system": "Windows",
+      "file": "CineDeploy-2.3.0-setup.exe",
+      "url": "https://d256uo02zng5wx.cloudfront.net/cinedeploy/f0173649496fca3a/CineDeploy-2.3.0-setup.exe.enc",
+      "size": 4674552,
+      "sha256": "2fa54de825ad392ff1962a49a8f57f5f71630c400adb7b713488aa4e9f1b7d28"
+    }
+  ],
+  "key_url": "https://73f6o55s3tcynhkocvxwuq2r2a0efnii.lambda-url.eu-west-2.on.aws/"
+}
