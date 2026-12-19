@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "product": "sweej-recipes",
+  "version": "0.1.47",
+  "released": "2026-12-19",
+  "page": "https://tools.sweetjusticesound.com/sweej-recipes/",
+  "downloads": [
+    {
+      "system": "macOS",
+      "file": "SweejRecipes-0.1.47-macOS-Installer.pkg",
+      "url": "https://d256uo02zng5wx.cloudfront.net/sweej-recipes/c7f63bbd652c1e3a/SweejRecipes-0.1.47-macOS-Installer.pkg.enc",
+      "size": 33066082,
+      "sha256": "07fe0560ca5a2b6b8589e43440ba1b57521145bd27fce11965cebf82b25bef91"
+    },
+    {
+      "system": "Windows",
+      "file": "SweejRecipes-0.1.47-Windows-Installer.exe",
+      "url": "https://d256uo02zng5wx.cloudfront.net/sweej-recipes/8e47c6e496340293/SweejRecipes-0.1.47-Windows-Installer.exe.enc",
+      "size": 10448720,
+      "sha256": "b4c6f1389bc63b1697193fbdd9a7ca0d0597cba29c75b0a7e28f1b9bb700d12d"
+    }
+  ],
+  "key_url": "https://73f6o55s3tcynhkocvxwuq2r2a0efnii.lambda-url.eu-west-2.on.aws/"
+}
