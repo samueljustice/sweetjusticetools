@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "product": "hone",
+  "version": "0.2.0",
+  "released": "2026-12-28",
+  "page": "https://tools.sweetjusticesound.com/hone/",
+  "downloads": [
+    {
+      "system": "macOS",
+      "file": "HONE-0.2.0-macOS-Installer.pkg",
+      "url": "https://d256uo02zng5wx.cloudfront.net/hone/7acfadac3d927800/HONE-0.2.0-macOS-Installer.pkg.enc",
+      "size": 22867926,
+      "sha256": "525c2924734d1036971546e41936ecc83d982b9394a8020acf68180b1d2a78d5"
+    },
+    {
+      "system": "Windows",
+      "file": "HONE-0.2.0-Windows-Installer.exe",
+      "url": "https://d256uo02zng5wx.cloudfront.net/hone/4a7c6610871be310/HONE-0.2.0-Windows-Installer.exe.enc",
+      "size": 8329088,
+      "sha256": "2e60e1e89c6bd8375ae57be4fe1268ec056dc191d08b1805bd19b554468e6858"
+    }
+  ],
+  "key_url": "https://73f6o55s3tcynhkocvxwuq2r2a0efnii.lambda-url.eu-west-2.on.aws/"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "product": "mixchecker",
+  "version": "0.5.1",
+  "released": "2026-12-24",
+  "page": "https://tools.sweetjusticesound.com/mixchecker/",
+  "downloads": [
+    {
+      "system": "macOS",
+      "file": "MixChecker-0.5.1-macOS-Installer.pkg",
+      "url": "https://d256uo02zng5wx.cloudfront.net/mixchecker/a1696cfd88ce9cd4/MixChecker-0.5.1-macOS-Installer.pkg.enc",
+      "size": 39534585,
+      "sha256": "d55d9b0b6f5b3fd955e259a0372e5ca4d928e3efe9819822e1eb3755ca3f2386"
+    },
+    {
+      "system": "Windows",
+      "file": "MixChecker-0.5.1-Windows-Installer.exe",
+      "url": "https://d256uo02zng5wx.cloudfront.net/mixchecker/847506bcf7ae6295/MixChecker-0.5.1-Windows-Installer.exe.enc",
+      "size": 21723784,
+      "sha256": "b4e07a9ffe4fb77a0ea0d3525d7352583c1745a36cbf1bdb23e904b6511b7fca"
+    }
+  ],
+  "key_url": "https://73f6o55s3tcynhkocvxwuq2r2a0efnii.lambda-url.eu-west-2.on.aws/"
+}

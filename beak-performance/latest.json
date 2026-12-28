@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "product": "beak-performance",
+  "version": "0.1.0",
+  "released": "2026-12-24",
+  "page": "https://tools.sweetjusticesound.com/beak-performance/",
+  "downloads": [
+    {
+      "system": "macOS",
+      "file": "BeakPerformance-0.1.0-macOS-Installer.pkg",
+      "url": "https://d256uo02zng5wx.cloudfront.net/beak-performance/2115678a110e678a/BeakPerformance-0.1.0-macOS-Installer.pkg.enc",
+      "size": 17626847,
+      "sha256": "410dc9eb0a4038492a9f4894dde10598727379cf759787bd54fc4723b7c895d1"
+    }
+  ],
+  "key_url": "https://73f6o55s3tcynhkocvxwuq2r2a0efnii.lambda-url.eu-west-2.on.aws/"
+}

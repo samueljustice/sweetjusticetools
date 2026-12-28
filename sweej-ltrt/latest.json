@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "product": "sweej-ltrt",
+  "version": "0.1.4",
+  "released": "2026-12-25",
+  "page": "https://tools.sweetjusticesound.com/sweej-ltrt/",
+  "downloads": [
+    {
+      "system": "macOS",
+      "file": "SweejLtRt-0.1.4-macOS-Installer.pkg",
+      "url": "https://d256uo02zng5wx.cloudfront.net/sweej-ltrt/2d63d53fb8e348e1/SweejLtRt-0.1.4-macOS-Installer.pkg.enc",
+      "size": 211277596,
+      "sha256": "0951389987885943aace0f8fa251c9e8d57587d9ca111b2cf7838b5174d326b8"
+    },
+    {
+      "system": "Windows",
+      "file": "SweejLtRt-0.1.4-Windows-Installer.exe",
+      "url": "https://d256uo02zng5wx.cloudfront.net/sweej-ltrt/a5d13e1c8352514d/SweejLtRt-0.1.4-Windows-Installer.exe.enc",
+      "size": 73348424,
+      "sha256": "e653e4ec569035e7a53210923c851ce4cd20a414d77daa92b68890021ed3abdb"
+    }
+  ],
+  "key_url": "https://73f6o55s3tcynhkocvxwuq2r2a0efnii.lambda-url.eu-west-2.on.aws/"
+}

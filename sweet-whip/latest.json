@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "product": "sweet-whip",
+  "version": "0.15.0",
+  "released": "2026-12-23",
+  "page": "https://tools.sweetjusticesound.com/sweet-whip/",
+  "downloads": [
+    {
+      "system": "macOS",
+      "file": "SweetWhip-0.15.0-macOS-Installer.pkg",
+      "url": "https://d256uo02zng5wx.cloudfront.net/sweet-whip/a41b987a30bba55f/SweetWhip-0.15.0-macOS-Installer.pkg.enc",
+      "size": 199503163,
+      "sha256": "40a9fcc7878888c5feb305cdf1e28be9a00009a8f43866ec6aa847ff413b9ced"
+    },
+    {
+      "system": "Windows",
+      "file": "SweetWhip-0.15.0-Windows-Installer.exe",
+      "url": "https://d256uo02zng5wx.cloudfront.net/sweet-whip/a81a2310b54c23e8/SweetWhip-0.15.0-Windows-Installer.exe.enc",
+      "size": 69536672,
+      "sha256": "15a50c6293ffb5a1d04f4341c154f94ac5bdb2c709ff7cbbd277aaf5c482081f"
+    }
+  ],
+  "key_url": "https://73f6o55s3tcynhkocvxwuq2r2a0efnii.lambda-url.eu-west-2.on.aws/"
+}
